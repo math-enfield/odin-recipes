@@ -1,0 +1,22 @@
+*{
+    background-color: azure;
+}
+.heavy.light{
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ .heavy{
+    color: white;
+    background-color: red;
+ }
+ .light{
+    color: white;
+    background-color: orange;
+ }
+ .avatar .proportioned{
+    width: 300px;
+ }
+ .avatar.distorted{
+    width: 200px;
+    height: 400px;
+ }
